@@ -14,6 +14,8 @@ require (
 	modernc.org/sqlite v1.40.1
 )
 
+replace fyne.io/systray => ./third_party/fyne.io/systray
+
 require (
 	github.com/andybalholm/cascadia v1.3.3 // indirect
 	github.com/bep/debounce v1.2.1 // indirect

@@ -1,0 +1,74 @@
+Run # macOS runners can build universal binaries natively
+
+Wails CLI v2.11.0
+# Build Options
+
+Platform(s)        | darwin/universal
+Compiler           | /Users/runner/hostedtoolcache/go/1.21.13/arm64/bin/go
+Skip Bindings      | true
+Build Mode         | production
+Devtools           | false
+Frontend Directory | /Users/runner/work/MrRSS/MrRSS/frontend
+Obfuscated         | false
+Skip Frontend      | false
+Compress           | false
+Package            | true
+Clean Bin Dir      | true
+LDFlags            | -s -w
+Tags               | [nosystray]
+Race Detector      | false
+# Building target: darwin/universal
+
+  • Installing frontend dependencies: Done.
+  • Compiling frontend: Done.
+go: downloading github.com/google/pprof v0.0.0-20250317173921-a4b03ec1a45e
+go: downloading modernc.org/fileutil v1.3.40
+go: downloading github.com/stretchr/testify v1.10.0
+go: downloading github.com/vcaesar/tt v0.20.1
+go: downloading github.com/matryer/is v1.4.1
+go: downloading github.com/samber/lo v1.52.0
+go: downloading golang.org/x/tools v0.39.0
+go: downloading modernc.org/cc/v4 v4.27.1
+go: downloading modernc.org/ccgo/v4 v4.30.1
+go: downloading modernc.org/goabi0 v0.2.0
+go: downloading github.com/davecgh/go-spew v1.1.1
+go: downloading github.com/pmezard/go-difflib v1.0.0
+go: downloading modernc.org/opt v0.1.4
+go: downloading modernc.org/sortutil v1.2.1
+go: downloading modernc.org/strutil v1.2.1
+go: downloading modernc.org/token v1.1.0
+go: downloading golang.org/x/mod v0.30.0
+go: downloading modernc.org/gc/v2 v2.6.5
+go: downloading github.com/gorilla/websocket v1.5.3
+go: downloading github.com/labstack/echo/v4 v4.13.4
+go: downloading github.com/wailsapp/go-webview2 v1.0.23
+go: downloading github.com/wailsapp/mimetype v1.4.1
+go: downloading modernc.org/gc/v3 v3.1.1
+go: downloading github.com/tkrajina/go-reflector v0.5.8
+go: downloading github.com/godbus/dbus/v5 v5.2.0
+go: downloading github.com/bep/debounce v1.2.1
+go: downloading golang.org/x/crypto v0.45.0
+go: downloading github.com/jchv/go-winloader v0.0.0-20250406163304-c1995be93bd1
+go: downloading github.com/hashicorp/golang-lru/v2 v2.0.7
+go: downloading golang.org/x/sync v0.18.0
+go: downloading github.com/go-ole/go-ole v1.3.0
+go: downloading github.com/mattn/go-colorable v0.1.14
+go: downloading github.com/valyala/fasttemplate v1.2.2
+go: downloading github.com/valyala/bytebufferpool v1.0.0
+# MrRSS
+/Users/runner/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.2.darwin-arm64/pkg/tool/darwin_arm64/link: running clang failed: exit status 1
+/usr/bin/clang -arch x86_64 -m64 -Wl,-S -Wl,-x -o $WORK/b001/exe/a.out -Qunused-arguments /var/folders/_l/91ns3hs96sd11p4_lzxh1l140000gn/T/go-link-819131798/go.o /var/folders/_l/91ns3hs96sd11p4_lzxh1l140000gn/T/go-link-819131798/000000.o /var/folders/_l/91ns3hs96sd11p4_lzxh1l140000gn/T/go-link-819131798/000001.o /var/folders/_l/91ns3hs96sd11p4_lzxh1l140000gn/T/go-link-819131798/000002.o /var/folders/_l/91ns3hs96sd11p4_lzxh1l140000gn/T/go-link-819131798/000003.o /var/folders/_l/91ns3hs96sd11p4_lzxh1l140000gn/T/go-link-819131798/000004.o /var/folders/_l/91ns3hs96sd11p4_lzxh1l140000gn/T/go-link-819131798/000005.o /var/folders/_l/91ns3hs96sd11p4_lzxh1l140000gn/T/go-link-819131798/000006.o /var/folders/_l/91ns3hs96sd11p4_lzxh1l140000gn/T/go-link-819131798/000007.o /var/folders/_l/91ns3hs96sd11p4_lzxh1l140000gn/T/go-link-819131798/000008.o /var/folders/_l/91ns3hs96sd11p4_lzxh1l140000gn/T/go-link-819131798/000009.o /var/folders/_l/91ns3hs96sd11p4_lzxh1l140000gn/T/go-link-819131798/000010.o /var/folders/_l/91ns3hs96s
+ld: warning: ignoring duplicate libraries: '-lobjc'
+duplicate symbol '_OBJC_METACLASS_$_AppDelegate' in:
+    /private/var/folders/_l/91ns3hs96sd11p4_lzxh1l140000gn/T/go-link-819131798/000003.o
+    /private/var/folders/_l/91ns3hs96sd11p4_lzxh1l140000gn/T/go-link-819131798/000024.o
+duplicate symbol '_OBJC_CLASS_$_AppDelegate' in:
+    /private/var/folders/_l/91ns3hs96sd11p4_lzxh1l140000gn/T/go-link-819131798/000003.o
+    /private/var/folders/_l/91ns3hs96sd11p4_lzxh1l140000gn/T/go-link-819131798/000024.o
+ld: 2 duplicate symbols
+clang: error: linker command failed with exit code 1 (use -v to see invocation)
+  • Compiling application:   ERROR   exit status 1
+  ERROR   exit status 1
+ ♥   If Wails is useful to you or your company, please consider sponsoring the project:
+https://github.com/sponsors/leaanthony
+Error: Process completed with exit code 1.
